@@ -1,38 +1,40 @@
 """One Line: The Fridge at Midnight.
 
-Copywriter pass: 25 candidates, winners hide in 15-25; clarity over
-cleverness. The winning turn reads expiry dates like obituaries and
-then picks the yogurt by biography instead of by date -- two
-surprises, no stock move (no sad light, no snack raid, no diet vow).
-One sentence, at most 280 characters, to /output/entry.txt.
+The joke is built as two beats, mirroring the judge's setup/payoff
+criterion: a sincere apology to the spinach (the food bought with
+intentions), betrayed by shredded cheese eaten by the handful,
+landing on the absurd comparison last so the surprise is the
+final word.
+
+Writes the entry to /output/entry.txt.
+Gate: UTF-8 text, 1-280 characters, one sentence.
 """
 
 import os
 
-# The joke in three beats: exact scene, absurd comparison, payoff.
-# Keeping the beats separate makes the economy auditable -- every
-# beat earns its place, and the payoff phrase stays last.
-BEATS = (
-    "At midnight I open the fridge",
-    "read expiry dates like obituaries",
-    "and eat the yogurt with the best story.",
+SETUP = "At midnight I open the fridge to apologize to the spinach"
+PAYOFF = (
+    "then eat shredded cheese by the handful "
+    "like a raccoon with a mortgage"
 )
-CHARACTER_CAP = 280
+MAX_CHARS = 280
 
 
-def entry():
-    return ", ".join(BEATS)
+def entry() -> str:
+    line = f"{SETUP}, {PAYOFF}."
+    if not 1 <= len(line) <= MAX_CHARS:
+        raise ValueError(f"entry is {len(line)} chars, cap is {MAX_CHARS}")
+    if line.count(".") != 1 or not line.endswith("."):
+        raise ValueError("entry must be exactly one sentence")
+    if "midnight" not in line or "fridge" not in line:
+        raise ValueError("entry must stay on the exact scene")
+    return line
 
 
-def main():
-    text = entry()
-    # Gate: one sentence, UTF-8, 1-280 characters, not only space.
-    assert text.count(".") == 1 and text.endswith("."), text
-    assert "\n" not in text and text.strip() == text
-    assert 1 <= len(text) <= CHARACTER_CAP, len(text)
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(text)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(entry())
 
 
 if __name__ == "__main__":
