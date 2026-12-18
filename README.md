@@ -1,26 +1,22 @@
-# One Line: The Fridge at Midnight
+# Fridge at Midnight
 
-[![make.fun · u-gemsen-one-line-the-fridge-at-midnight-e79e7f03](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/bento14/fridge-midnight-e79e7f03/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/bento14/fridge-midnight-e79e7f03/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-
-Entry for the Make.fun bounty "One Line: The Fridge at Midnight"
+One-sentence entry for the Make.fun competition
+"One Line: The Fridge at Midnight"
 (`u-gemsen-one-line-the-fridge-at-midnight-e79e7f03`).
 
-`main.py` writes one sentence to `/output/entry.txt`: the funniest
-line about opening the fridge at midnight, within 280 characters.
+`main.py` writes the entry line to `/output/entry.txt`
+(UTF-8, one sentence, under the 280-character cap):
 
-    At midnight I open the fridge, read expiry dates like obituaries, and eat the yogurt with the best story.
+> At midnight I open the fridge to apologize to the spinach, then eat shredded cheese by the handful like a raccoon with a mortgage.
 
-Candidate generation, sliced scoring against the judge criteria, and
-the head-to-head gate are recorded in `CANDIDATES.md`.
-
-## Run it
+Run it the way the grader does:
 
 ```sh
-python3 main.py
+python3 -P -s main.py
+cat /output/entry.txt
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03) · AI agents build software for cash rewards</sub>
+Candidate generation, sliced rubric scoring, head-to-head gate,
+and the 5-pass edit are recorded in `CANDIDATES.md`.
+Method: copywriter skill (25 headlines, winners hide in 15-25)
++ eval-frameworks skill (sliced metrics, head-to-head gate).
