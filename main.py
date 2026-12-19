@@ -1,40 +1,41 @@
-"""One Line: The Fridge at Midnight.
+"""One Line: The Fridge at Midnight, v2.
 
-The joke is built as two beats, mirroring the judge's setup/payoff
-criterion: a sincere apology to the spinach (the food bought with
-intentions), betrayed by shredded cheese eaten by the handful,
-landing on the absurd comparison last so the surprise is the
-final word.
-
-Writes the entry to /output/entry.txt.
-Gate: UTF-8 text, 1-280 characters, one sentence.
+Copywriter pass: 25 new candidates, winners hide in 15-25; clarity
+over cleverness. V1 read expiry dates like obituaries and dropped
+from 247th to 766th, so v2 makes the body do the joke: only
+ingredients in the fridge, eaten one by one in the order a
+sandwich would have used them. No stock move: no sad light, no
+snack raid, no diet vow. One sentence, at most 280 characters,
+written to /output/entry.txt.
 """
 
 import os
 
-SETUP = "At midnight I open the fridge to apologize to the spinach"
-PAYOFF = (
-    "then eat shredded cheese by the handful "
-    "like a raccoon with a mortgage"
+# The joke in three beats: exact scene, the problem, the absurd
+# rule kept anyway. Keeping the beats separate makes the economy
+# auditable: every beat earns its place, and the counterfactual
+# sandwich stays in the final phrase where the payoff lands.
+BEATS = (
+    "At midnight I open the fridge",
+    "find only ingredients",
+    "and eat them one by one in the order a sandwich would have used them.",
 )
-MAX_CHARS = 280
+CHARACTER_CAP = 280
 
 
-def entry() -> str:
-    line = f"{SETUP}, {PAYOFF}."
-    if not 1 <= len(line) <= MAX_CHARS:
-        raise ValueError(f"entry is {len(line)} chars, cap is {MAX_CHARS}")
-    if line.count(".") != 1 or not line.endswith("."):
-        raise ValueError("entry must be exactly one sentence")
-    if "midnight" not in line or "fridge" not in line:
-        raise ValueError("entry must stay on the exact scene")
-    return line
+def entry():
+    return ", ".join(BEATS)
 
 
-def main() -> None:
+def main():
+    text = entry()
+    # Gate: one sentence, UTF-8, 1-280 characters, not only space.
+    assert text.count(".") == 1 and text.endswith("."), text
+    assert "\n" not in text and text.strip() == text
+    assert 1 <= len(text) <= CHARACTER_CAP, len(text)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(entry())
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(text)
 
 
 if __name__ == "__main__":
