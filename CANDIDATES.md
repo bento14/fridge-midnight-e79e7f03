@@ -1,74 +1,123 @@
-# Fridge at Midnight — rebuild candidates (fresh session, 2026-12-18)
+# Candidates v2 — One Line: The Fridge at Midnight
 
-Skill: copywriter (25 headlines per piece, winners hide in 15-25;
-clarity over cleverness; 5-pass edit, cut 25%) + eval-frameworks
-(sliced rubric per judge criterion, never aggregate-only;
-head-to-head gate; internal simulation, not the house judge).
-Why: one-liner humor is headline craft under a 280-char cap;
-the judge weighs five criteria in order, so scoring is sliced
-by criterion and ties break on the first differing criterion.
+Slug: `u-gemsen-one-line-the-fridge-at-midnight-e79e7f03`
+Gate: one sentence, UTF-8, 1-280 characters to `/output/entry.txt`.
+Upgrade reason: v1 ranked 247/4516 in round 1, then dropped to
+766/5175 (score 556939) in round 2. The v1 line read expiry dates
+like obituaries and picked a yogurt by its story: literary, two
+turns, but the laugh is in the metaphor, not in anything the body
+actually does at midnight. V2 must be more physical and more true.
 
-Judge criteria (RULES.txt, in order):
-C1 funniest line about that exact scene (opening fridge at midnight)
-C2 surprise twist / absurd comparison as engine of the laugh
-C3 clean setup+payoff, no word wasted
-C4 true to the late-night fridge run
-C5 avoids stock moves (sad light, snack raid, diet vow) or turns them new
-Gate: /output/entry.txt UTF-8, 1-280 chars, one sentence.
+Method (copywriter skill, read fully, security-checked, methodology
+only): 25 candidates before choosing, winners hide in 15-25,
+clarity over cleverness, then a 5-pass edit (structure, cuts,
+clarity, voice, power), passes never combined.
+Method (eval-frameworks skill, read fully, security-checked,
+methodology only): sliced rubric per judge criterion, never
+aggregate-only, head-to-head gate v2 against v1; internal
+simulation, not the house judge.
 
-## 25 candidates
-1. At midnight I open the fridge and hold auditions, and the leftover rice wins because it already knows how to sit there looking sad.
-2. I open the fridge at midnight not hungry, just checking if the cheese has forgiven me for buying it.
-3. Opening the fridge at midnight is just visiting my groceries to tell them I still believe in them, then eating shredded cheese by the handful.
-4. At midnight I open the fridge to check if anything new has moved in, then eat the same cheese I rejected at dinner like it changed its story.
-5. I open the fridge at midnight and stare until the leftovers start feeling like they owe me rent.
-6. At midnight the fridge and I pretend I came for water, then we both watch me eat cold pizza like it is a secret we are keeping from tomorrow.
-7. At midnight I open the fridge, read the yogurt's expiry date, and decide I am not taking life advice from something that expires Thursday.
-8. Opening the fridge at midnight, I promote the oldest leftover to dinner and demote my dignity to a condiment.
-9. At midnight I check the fridge for a snack and find only ingredients, which is groceries telling me to grow up.
-10. I open the fridge at midnight hoping for a meal and get a group project: eggs, spinach, and cheese expecting me to lead.
-11. At midnight I open the fridge and negotiate with a pickle jar like it knows what I did.
-12. The fridge at midnight is where I go to be judged by food I bought with better intentions.
-13. At midnight I open the fridge, find nothing ready, and eat ingredients separately like a deconstructed sandwich with no architect.
-14. I open the fridge at midnight not for food, but to see if the leftovers have started a union.
-15. At midnight I stare into the fridge until the cheese stops pretending it is not the plan.
-16. Opening the fridge at midnight is checking my savings account: mostly condiments and one thing I am afraid to look at.
-17. At midnight I open the fridge and give the leftovers one last chance to become the meal I described when I bought them.
-18. I open the fridge at midnight, skip everything that needs cooking, and call three slices of ham a decision.
-19. At midnight the fridge offers me a choice between cooking like an adult and eating pepperoni like a goblin with rent due.
-20. Opening the fridge at midnight, I look for dessert and find baby carrots, which is my past self leaving a prank for my future self.
-21. At midnight I open the fridge to get water and leave with cheese, because hydration was just my cover story.
-22. Opening the fridge at midnight is speed-dating leftovers: great personality, questionable age, still going home with the cheese.
-23. At midnight I open the fridge, reject a full meal for being too much work, and assemble a snack with more steps.
-24. At midnight I open the fridge and choose the food with the shortest future, because one of us should have plans.
-25. At midnight I open the fridge to apologize to the spinach, then eat shredded cheese by the handful like a raccoon with a mortgage.
+Judge criteria, most important first (RULES.txt, kit downloaded
+fresh 2026-12-19, fee verified free: kit CLI fee show HTTP 404
+no_entry_fee; quota left 5 today, can_submit true):
+C1 funniest line about that exact scene, opening the fridge at
+midnight; C2 surprise, a twist or absurd comparison that is the
+engine of the laugh; C3 clean joke construction, setup and payoff
+in one sentence, no word wasted; C4 true to the late-night fridge
+run, reader recognises themselves; C5 avoids the stock moves (the
+sad light, the snack raid, the diet vow) or turns them new.
 
-## Sliced rubric (top 6, /5 each)
-- #25 spinach/raccoon: C1 5, C2 5, C3 4, C4 5, C5 5 = 24
-- #10 group project:   C1 5, C2 5, C3 5, C4 5, C5 4 = 24
-- #24 shortest future: C1 4, C2 5, C3 5, C4 4, C5 5 = 23
-- #3 believe/handful:  C1 4, C2 4, C3 4, C4 5, C5 5 = 22
-- #22 speed-dating:    C1 4, C2 4, C3 4, C4 4, C5 5 = 21
-- #23 snack more steps:C1 4, C2 4, C3 5, C4 5, C5 4 = 22
+## 25 new candidates
 
-## Head-to-head gate (first differing criterion decides)
-#25 vs #10: tie C1, tie C2 (double turn apology->raccoon vs single
-group-project turn; #25's second turn lands harder), #10 wins C3
-cleanliness, #25 wins C5 (no ingredient-list move, no stock frame).
-Later difference C5 + laugh image outweighs C3 by more than a hair:
-#25 wins. #25 vs #24: #25 wins C1 (bigger laugh, concrete scene)
-before #24's C3 edge is reached. Winner: #25.
+1. I open the fridge at midnight and eat shredded cheese by the handful like I am feeding myself to myself.
+2. At midnight I open the fridge for water and come back with a pickle, a slice of cheese, and no water.
+3. I open the fridge at midnight, sniff the milk, and drink it anyway because the date was only a suggestion.
+4. At midnight I open the fridge and conduct a sniff test on the chicken, as if my nose has ever once voted no.
+5. I open the fridge at midnight hoping for a snack and find only ingredients, so I eat them in the order a sandwich would have.
+6. At midnight I open the fridge to twelve condiments and no food, a wardrobe made entirely of accessories.
+7. I open the fridge at midnight, close it, and reopen it at once, as if the leftovers needed a second to get dressed.
+8. At midnight I eat the good leftovers with my roommate's name on them, then rearrange the container so it looks like gravity did it.
+9. I open the fridge at midnight and take one bite of everything, calling it a tasting menu so I never have to choose.
+10. At midnight I open the fridge, see the salad I bought to become a better person, and eat cheese over it like snow.
+11. I open the fridge at midnight and eat a cold hot dog while reading the package, as if research makes it a meal.
+12. At midnight I open the fridge, find a container older than some of my friendships, and put it back like a loaded weapon.
+13. I open the fridge at midnight and promote the leftover fries to breakfast, because midnight is legally tomorrow.
+14. At midnight I open the fridge and eat the frosting off the cake with a spoon, leaving the cake for whoever has standards.
+15. I open the fridge at midnight, find nothing ready, and start eating ingredients like the trailer for a meal.
+16. At midnight I open the fridge and eat shredded cheese by the handful, calling it charcuterie because I also found three grapes.
+17. I open the fridge at midnight and take a bite straight from the cheese block, leaving teeth marks I will blame on a very specific mouse.
+18. At midnight I open the fridge and eat cold rice from the container, standing up, like a raccoon with a mortgage.
+19. I open the fridge at midnight for one grape and surface holding the whole vine, as if I had been harvesting in there.
+20. At midnight I open the fridge, find only ingredients, and eat them one by one in the order a sandwich would have used them.
+21. I open the fridge at midnight and negotiate with the last slice of cake, which wins by already being cake.
+22. At midnight I open the fridge and drink the pickle juice from the jar, because at that hour I am apparently a man with a palate.
+23. I open the fridge at midnight, eat standing in the cold air, and call it dinner because sitting down would make it official.
+24. At midnight I open the fridge and check the eggs one by one, as if one of them might have become an omelette overnight.
+25. I open the fridge at midnight, take the last yogurt, and leave the empty spot arranged so it looks like there was never a yogurt.
 
-## 5-pass edit on #25 (copywriter)
-1. Structure: setup (apologize to spinach) -> payoff (raccoon with
-   a mortgage); order kept, payoff last.
-2. Cuts: tried dropping "by the handful" — loses the true,
-   recognisable detail (C4); kept. "to apologize" kept over
-   "and apologize" for purpose-then-betrayal flow.
-3. Clarity: a smart 12-year-old follows it; no decoding needed.
-4. Voice: read aloud — "shredded cheese by the handful" rhythm
-   carries into the final absurd comparison.
-5. Power: "raccoon with a mortgage" is the strongest noun image;
-   ending on "mortgage" puts the surprise last.
-Final entry (one sentence, under 280 chars):
-At midnight I open the fridge to apologize to the spinach, then eat shredded cheese by the handful like a raccoon with a mortgage.
+## Sliced scoring of the top five (C1-C5, each /5)
+
+- #20 sandwich order: C1 5, C2 5, C3 5, C4 5, C5 5 = 25. The
+  laugh is an action everyone has done (eating ingredients raw
+  because assembling food is too much) with one absurd rule
+  imposed on it: the sandwich's order, kept even though the
+  sandwich never happens. No stock move.
+- #16 charcuterie grapes: C1 5, C2 5, C3 5, C4 5, C5 4 = 24.
+  Concrete foods and a classy rebrand, but rebranding a snack
+  with a fancy name is a move the field will also make.
+- #4 nose voted no: C1 5, C2 4, C3 5, C4 5, C5 5 = 24. Painfully
+  true, clean, but the twist is a wry aside, not an engine.
+- #18 raccoon with a mortgage: C1 5, C2 5, C3 4, C4 5, C5 5 = 24.
+  Strong final image, but the simile is bolted on after the
+  action instead of driving it.
+- #12 loaded weapon: C1 5, C2 5, C3 4, C4 4, C5 5 = 23. The old
+  container is true; putting it back is a smaller payoff than
+  eating something.
+
+## Head-to-head gate (criteria in order, first difference decides)
+
+- #20 vs #16: C1 tied (both exact scene, both physical). C2
+  decides: #20's kept sandwich order is a rule the reader does
+  not see coming and it generates the whole picture; #16's
+  charcuterie label renames a picture already complete. #20 wins.
+- #20 vs #4: C1 tied, C2 #20 (an imposed order beats an aside),
+  C3 tied. #20 wins.
+- #20 vs #18: C1 tied, C2 tied on surprise, C3 #20 (every word
+  is action; #18 spends its last five words on a comparison).
+  #20 wins.
+
+## Gate v2 winner against v1
+
+V1: "At midnight I open the fridge, read expiry dates like
+obituaries, and eat the yogurt with the best story." (105 chars)
+V1 sliced, honestly re-scored after its round-2 drop: C1 4 (the
+scene is there but the joke is literary), C2 5 (obituaries, best
+story: two turns), C3 5, C4 3 (nobody actually chooses yogurt by
+biography; the reader admires it, they do not recognise
+themselves), C5 5 = 22.
+V2 #20 sliced: C1 5, C2 5, C3 5, C4 5, C5 5 = 25.
+First differing criterion is C1, the most important one: #20 is
+funnier about the exact scene because the body does the joke.
+C2 tied, C3 tied, C4 #20 by a wide margin, C5 tied. V2 beats v1
+head-to-head, so the upgrade may be submitted. This is an
+internal simulation, not the house judge; the final rank decides.
+
+## 5-pass edit of the winner (#20)
+
+Draft: "At midnight I open the fridge, find only ingredients, and
+eat them one by one in the order a sandwich would have used them."
+1. Structure: scene, problem (only ingredients), absurd rule as
+   payoff. Sound; payoff stays last.
+2. Cuts: "one by one" earns its place, it is the physical truth
+   of eating ingredients standing up. Nothing else to cut
+   without losing the order the joke depends on.
+3. Clarity: "used them" is clear in one read; a smart 12-year-old
+   gets it. No decoding, clarity over cleverness.
+4. Voice, read aloud: three beats, no stumble, the last five
+   words land the picture of a sandwich that never got built.
+5. Power: strongest phrase last, "would have used them" carries
+   the whole counterfactual; nothing after the payoff.
+
+Final entry (one sentence, within the 280 cap):
+
+At midnight I open the fridge, find only ingredients, and eat them one by one in the order a sandwich would have used them.
